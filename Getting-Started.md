@@ -25,7 +25,7 @@ Now that FinnouTools is installed and configured, you can start using the variou
 
 - To learn more about a specific command, visit the corresponding wiki page.
 
-For example, if you want to learn how to use the `BrushToPattern` command, check out the [BrushToPattern Command](wiki/BrushToPattern-Command) page.
+For example, if you want to learn how to use the `BrushToPattern` command, check out the [BrushToPattern Command](https://github.com/yannicksuc/FinnouTools/wiki/BrushToPattern-Command) page.
 
 ## Troubleshooting
 
