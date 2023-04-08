@@ -13,6 +13,13 @@ To use the `BrushToPattern` command, follow these steps:
 For example, if you want to apply your brush only to stone blocks within the selected region, you would run the following command:
 `/brushtopattern minecraft:stone`
 
+## Notes
+
+- The `BrushToPattern` command only works for players in-game and cannot be used from the console.
+- Make sure to have a valid WorldEdit selection and an active brush before using the command.
+
+For more information on available patterns, consult the [WorldEdit documentation](https://worldedit.enginehub.org/en/latest/usage/general/patterns/).
+
 ![2023-04-09_00 28 50](https://user-images.githubusercontent.com/25967079/230745695-7c988695-ac02-492e-a4b0-b861b86603e0.png)
 ![2023-04-09_00 29 01](https://user-images.githubusercontent.com/25967079/230745691-612af058-7a49-46d6-a9b7-a90523c28b60.png)
 ![2023-04-09_00 30 07](https://user-images.githubusercontent.com/25967079/230745693-475e7671-9cc1-4110-85b9-964572e23b42.png)
