@@ -7,8 +7,8 @@ FinnouTools is a collection of powerful tools and commands designed to improve t
 ## Table of Contents
 - [Getting Started](wiki/Getting-Started)
 - Commands : 
--- [BrushToPattern Command](wiki/Command-:-Brush-To-Pattern)
--- [GiveInvisibleFrame Command](wiki/Command-:-Give-Invisible-Item-Frame)
+ - [BrushToPattern Command](wiki/Command-:-Brush-To-Pattern)
+ - [GiveInvisibleFrame Command](wiki/Command-:-Give-Invisible-Item-Frame)
 - [FAQ](wiki/FAQ) (#WIP)
 - [Contributing](wiki/Contributing) (#WIP)
 - [Changelog](wiki/Changelog) (#WIP)
